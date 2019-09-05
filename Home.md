@@ -1,8 +1,3 @@
 ![](https://github.com/steve-stanton/AltCmdStore/blob/master/ShadedAltKey.png)
 
 This wiki describes how to work with the AltCmd console application, and illustrates what each command produces.
-
-##### Table of Contents  
-
-[Create a new command store](https://github.com/steve-stanton/AltCmdStore/wiki/Create-a-new-command-store.md)  
-[Names and IDs](/Names-and-IDs.md)
