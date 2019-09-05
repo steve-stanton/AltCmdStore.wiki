@@ -4,5 +4,5 @@ This wiki describes how to work with the AltCmd console application, and illustr
 
 ##### Table of Contents  
 
-[Create a new command store](/Create-a-new-command-store.md)  
+[Create a new command store](https://github.com/steve-stanton/AltCmdStore/wiki/Create-a-new-command-store.md)  
 [Names and IDs](/Names-and-IDs.md)
