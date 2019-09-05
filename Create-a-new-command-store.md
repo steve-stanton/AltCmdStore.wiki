@@ -41,7 +41,7 @@ Command data is immutable. The content of all #.json files will never change.
 ## {guid}.ac
 A file with the ".ac" file type holds metadata relating to the master branch for the new store. The file name is a GUID that was generated to uniquely identify the branch.
 
-The user-perceived name for this branch is 'hello', matching the name of the folder that contains the AC file. The system does not care what the folder name is, so you can rename the enclosing folder if you want to.
+The user-perceived name for this branch is 'hello', matching the name of the folder that contains the AC file.
 
 Unlike command data files, the content of an AC file will be updated each time a command is appended to the branch (at the very least, the value for the CommandCount property will be incremented).
 
