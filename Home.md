@@ -6,3 +6,4 @@ This wiki describes how to work with the AltCmd console application, and illustr
  * [Run AltCmd session](https://github.com/steve-stanton/AltCmdStore/wiki/Run-AltCmd-Session)
  * [Names and IDs](https://github.com/steve-stanton/AltCmdStore/wiki/Names-and-IDs)
  * [Add some stuff](https://github.com/steve-stanton/AltCmdStore/wiki/Add-some-stuff)
+ * [Branches and Folders](https://github.com/steve-stanton/AltCmdStore/wiki/Branches-and-Folders)
