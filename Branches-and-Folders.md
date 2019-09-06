@@ -1,0 +1,77 @@
+When you create a new store, you get one branch (with a name that matches the name of the store). To create a child brand, run altcmd and use the branch command:
+
+``
+   C:\Alt> altcmd origin
+   Opened origin (current branch is origin)
+   [3]> branch order51
+   Created /origin/order51
+   [3]>
+``
+
+When you create a new branch, the current working branch does not get changed at all (that is why the prompt still says [3]). The branch command creates a sub-folder called "order51" and creates files in that new folder. If you look in C:\Alt\origin\order51, you will find two files:
+
+## 0.json
+0.json holds a description of the branch command that you just ran.
+
+``
+{
+  "CmdName": "ICreateBranch",
+  "Sequence": 0,
+  "CreatedAt": "2019-09-06T19:19:05.9334443Z",
+  "Name": "order51",
+  "CommandCount": 3
+}
+``
+
+The **CommandCount** property records the place in the parent where the branch was taken. This says how many commands have been inherited from the parent.
+
+## {guid}.ac
+A new AC file gets created to hold the metadata for the new branch.
+
+``
+{
+  "StoreId": "ab0d2fda-4312-4385-9b8a-feb67d7b4020",
+  "ParentId": "ab0d2fda-4312-4385-9b8a-feb67d7b4020",
+  "BranchId": "c311ec73-936a-4b7b-8d9f-6fa1ac206c75",
+  "CreatedAt": "2019-09-06T19:19:05",
+  "CommandCount": 1,
+  "CommandDiscount": 1,
+  "RefreshCount": 3,
+  "RefreshDiscount": 0,
+  "LastMerge": {},
+  "LastPush": 0
+}
+``
+
+Without wanting to go into every detail, the following properties are worth noting:
+
+ * **StoreId** is the ID of the command store that the branch was created in.
+
+ * **ParentId** holds the ID of the parent branch. In this case, that also matches the value for **StoreId** because the parent is also the root branch.
+
+* **CommandCount** is the number of commands in the new branch (referring to 0.json). This will increase as additional commands are appended to the branch.
+
+* **RefreshCount** is the number of commands in the parent that the child branch knows about. This will increase each time the child merges commands from the parent.
+
+The branch command has syntax like that in git. So as well as creating new branches, you can also list the branches in the store.
+
+``
+   [3]> branch --list
+   *  /origin
+      /origin/order51
+	  
+   4 commands in 2 local branches
+   [3]>
+``
+
+The line preceded with the * shows the current branch is still the root branch. To actually switch to the new branch, use the checkout command:
+
+``
+   [3]> checkout order51
+   order51[1]>
+``
+
+When you switch branch, the command prompt also changes to remind you what branch you are currently working with.
+   
+``
+   
