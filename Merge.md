@@ -1,6 +1,6 @@
 When you add commands to any branch, they are known only to that branch. If you want other branches to know about them, you need to use the **merge** command (there is no need to commit your changes prior to that).
 
-The merge command provided by altcmd makes it possible to merge commands from a child branch to its parent, and vice versa. ~~You cannot merge with any other branches.~~
+The merge command provided by altcmd makes it possible to merge commands from a child branch to its parent, and vice versa. **You cannot merge with any other branches.**
 
 To understand how this works, you can use the **recall** command to list the recent commands known to a branch. The basic recall command just lists the commands in the current branch:
 
