@@ -101,5 +101,6 @@ The same procedure is used to merge new commands from the parent into the child:
    9 commands in 2 local branches   
 ```
 
+Whenever you merge, you need to be working in the branch that is to receive the extra commands. So, having entered the extra name as part of the parent branch, we had to then switch to the child before doing the merge.
 
 
