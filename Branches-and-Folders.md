@@ -72,3 +72,15 @@ The line preceded with the * shows the current branch is still the root branch. 
 ```
 
 When you switch branch, the command prompt also changes to remind you what branch you are currently working with.
+
+## Command Aliases
+
+Altcmd tries to provide command line syntax like that used by the git command line. However, a number of command aliases are also hard-coded.
+
+ * branch = mkdir or md
+ 
+ * branch --list = ls or dir
+ 
+ * checkout = cd
+
+Given that each branch is a folder, and they are structured in exactly the same way, you may well find it is more natural to use the aliases when working with branches.
