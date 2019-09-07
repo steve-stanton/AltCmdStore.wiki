@@ -98,7 +98,7 @@ The same procedure is used to merge new commands from the parent into the child:
       /origin
    *  /origin/order51
    
-   8 commands in 2 local branches   
+   9 commands in 2 local branches   
 ```
 
 
