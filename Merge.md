@@ -28,7 +28,7 @@ Try adding some extra names to the order51 branch, and see what you get.
    order51[2]> name blitzen
    order51[3]> recall --all
    /origin/order51[2] = name blitzen
-   /origin/order51[2] = name rudolf
+   /origin/order51[1] = name rudolf
    /origin/order51[0] = branch order51 3
    /origin[2] = name fido
    /origin[1] = name rover

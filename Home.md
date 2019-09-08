@@ -8,3 +8,4 @@ This wiki describes how to work with the AltCmd console application, and illustr
  * [Add some stuff](https://github.com/steve-stanton/AltCmdStore/wiki/Add-some-stuff)
  * [Branches and Folders](https://github.com/steve-stanton/AltCmdStore/wiki/Branches-and-Folders)
  * [Merging](https://github.com/steve-stanton/AltCmdStore/wiki/Merge)
+ * [Clones](https://github.com/steve-stanton/AltCmdStore/wiki/Clone)
