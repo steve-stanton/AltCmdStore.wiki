@@ -3,19 +3,18 @@ To see what happens when commands are added to a branch, run an altcmd session a
 ```
    C:\Alt> altcmd origin
    Opened origin (current branch is origin)
-   [1]> name rover
-   [2]> name fido
-   [3]>
+   [1]> name Oliver
+   [2]>
  ```
  
-Notice that each time you enter a name, the prompt number increases. This means that additional command data has been written. Here is the command data in 2.json:
+Notice that having entered a name, the prompt number increases. This means that additional command data has been written. Here is the command data in 1.json:
 
 ```
 {
   "CmdName": "NameCmdLine",
-  "Sequence": 2,
-  "CreatedAt": "2019-09-05T20:04:20.1031502Z",
-  "Name": "fido"
+  "Sequence": 1,
+  "CreatedAt": "2019-09-10T19:33:23.8215795Z",
+  "Name": "Oliver"
 }
 ```
 
@@ -25,7 +24,7 @@ Every command data file contains three properties:
  
  * **Sequence** is the sequence number of the command (in a FileStore, this will match the number of the command data file). The command that creates a branch is always number 0.
  
- * **CreatedAt** is the time when the command was entered (in UTC).
+ * **CreatedAt** is the time when the command was entered.
  
 Any additional properties depend on the value for CmdName.
    

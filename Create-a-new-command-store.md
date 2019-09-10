@@ -15,9 +15,9 @@ By default, the init command will create a FileStore, which is just a folder on 
 {
   "CmdName": "ICreateStore",
   "Sequence": 0,
-  "CreatedAt": "2019-09-04T18:48:28.2691053Z",
-  "StoreId": "ab0d2fda-4312-4385-9b8a-feb67d7b4020",
-  "Name": "hello",
+  "CreatedAt": "2019-09-10T19:22:54.207612Z",
+  "StoreId": "3ed0cad0-dbb8-42ea-8ed1-f42f91877d5e",
+  "Name": "C:\\Alt\\hello",
   "Type": "File"
 }
 ````
@@ -27,11 +27,11 @@ Each command that you append to a branch will create a new #.json file with the 
 Command data is immutable. The content of all #.json files will never change.
 
 ## .root
-.root holds metadata relating to the overall store
+.root holds metadata relating to the overall store, including a unique ID for the store.
 
 ````
 {
-  "StoreId": "ab0d2fda-4312-4385-9b8a-feb67d7b4020",
+  "StoreId": "3ed0cad0-dbb8-42ea-8ed1-f42f91877d5e",
   "UpstreamId": "00000000-0000-0000-0000-000000000000",
   "UpstreamLocation": null,
   "PushTimes": null
@@ -47,16 +47,17 @@ Unlike command data files, the content of an AC file will be updated each time a
 
 ````
 {
-  "StoreId": "ab0d2fda-4312-4385-9b8a-feb67d7b4020",
+  "StoreId": "3ed0cad0-dbb8-42ea-8ed1-f42f91877d5e",
   "ParentId": "00000000-0000-0000-0000-000000000000",
-  "BranchId": "ab0d2fda-4312-4385-9b8a-feb67d7b4020",
-  "CreatedAt": "2019-09-04T18:48:28",
+  "BranchId": "3ed0cad0-dbb8-42ea-8ed1-f42f91877d5e",
+  "CreatedAt": "2019-09-10T19:22:54",
   "CommandCount": 1,
   "CommandDiscount": 0,
   "RefreshCount": 0,
   "RefreshDiscount": 0,
   "LastMerge": {},
-  "LastPush": 0
+  "LastPush": 0,
+  "IsCompleted": false
 }
 ````
 

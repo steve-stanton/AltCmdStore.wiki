@@ -20,22 +20,23 @@ Use the help command to list the available commands:
 ```
    [1]> help
 
-   init     Initialize a new command store
-   clone    Clones a repository into a newly created directory
-   branch   List or create branches
-   checkout Specify the current working branch
-   merge    Import commands from a neighbouring branch
-   fetch    Fetch the latest changes from the upstream store
-   push     Push all changes to the upstream store
-   recall   Recalls recent command lines
-   name     Save a name for use in testing
+   init       Initialize a new command store
+   clone      Clone a repository into a newly created directory
+   branch     List or create branches
+   checkout   Specify the current working branch
+   merge      Import commands from a neighbouring branch
+   fetch      Fetch the latest changes from the upstream store
+   push       Push all changes to the upstream store
+   recall     Recall recent command lines
+   name       Save a name for use in testing
+   complete	  Mark a branch as completed
 
    [1]>
 
 ```
 Entering help followed by the command name will list any command options.
 
-Suppose for example that you want to see what branches are currently defined. To do that, use the branch --list command:
+To see what branches are currently defined, use the branch --list command:
 
 ```
    [1]> branch --list

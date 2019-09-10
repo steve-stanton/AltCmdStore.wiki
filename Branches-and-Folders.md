@@ -3,12 +3,12 @@ When you create a new store, you get one branch (with a name that matches the na
 ```
    C:\Alt> altcmd origin
    Opened origin (current branch is origin)
-   [3]> branch order51
-   Created /origin/order51
-   [3]>
+   [2]> branch work
+   Created /origin/work
+   [2]>
 ```
 
-When you create a new branch, the current working branch does not get changed at all (that is why the prompt still says [3]). The branch command creates a sub-folder called "order51" and creates files in that new folder. If you look in C:\Alt\origin\order51, you will find two files:
+When you create a new branch, the current working branch does not get changed at all (that is why the prompt still says [2]). The branch command creates a sub-folder called "work" and creates files in that new folder. If you look in C:\Alt\origin\work, you will find two files:
 
 ## 0.json
 0.json holds a description of the branch command that you just ran.
@@ -17,9 +17,9 @@ When you create a new branch, the current working branch does not get changed at
 {
   "CmdName": "ICreateBranch",
   "Sequence": 0,
-  "CreatedAt": "2019-09-06T19:19:05.9334443Z",
-  "Name": "order51",
-  "CommandCount": 3
+  "CreatedAt": "2019-09-10T19:35:32.5991115Z",
+  "Name": "work",
+  "CommandCount": 2
 }
 ```
 
@@ -30,16 +30,17 @@ A new AC file gets created to hold the metadata for the new branch.
 
 ```
 {
-  "StoreId": "ab0d2fda-4312-4385-9b8a-feb67d7b4020",
-  "ParentId": "ab0d2fda-4312-4385-9b8a-feb67d7b4020",
-  "BranchId": "c311ec73-936a-4b7b-8d9f-6fa1ac206c75",
-  "CreatedAt": "2019-09-06T19:19:05",
+  "StoreId": "3ed0cad0-dbb8-42ea-8ed1-f42f91877d5e",
+  "ParentId": "3ed0cad0-dbb8-42ea-8ed1-f42f91877d5e",
+  "BranchId": "45855519-aa5e-4836-95fa-f8cc6e35e143",
+  "CreatedAt": "2019-09-10T19:35:32",
   "CommandCount": 1,
   "CommandDiscount": 1,
-  "RefreshCount": 3,
+  "RefreshCount": 2,
   "RefreshDiscount": 0,
   "LastMerge": {},
-  "LastPush": 0
+  "LastPush": 0,
+  "IsCompleted": false
 }
 ```
 
@@ -56,19 +57,19 @@ Without wanting to go into every detail, the following properties are worth noti
 The branch command has syntax like that in git. So as well as creating new branches, you can also list the branches in the store.
 
 ```
-   [3]> branch --list
+   [2]> branch --list
    *  /origin
-      /origin/order51
+      /origin/work
 	  
-   4 commands in 2 local branches
-   [3]>
+   3 commands in 2 local branches
+   [2]>
 ```
 
 The line preceded with the * shows the current branch is still the root branch. To actually switch to the new branch, use the checkout command:
 
 ```
-   [3]> checkout order51
-   order51[1]>
+   [2]> checkout work
+   work[1]>
 ```
 
 When you switch branch, the command prompt also changes to remind you what branch you are currently working with.
