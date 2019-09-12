@@ -101,5 +101,5 @@ Whenever you merge, you need to be working in the branch that is to receive the 
 
 
 <p align="right">
- <a href="https://github.com/steve-stanton/AltCmdStore/wiki/Clone">Next</a>
+ <a href="Clone">Next</a>
 </p>

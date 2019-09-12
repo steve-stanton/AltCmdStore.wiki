@@ -87,5 +87,5 @@ Altcmd tries to provide command line syntax like that used by the git command li
 Given that each branch is a folder, and they are structured in exactly the same way, you may well find it is more natural to use the aliases when working with branches.
 
 <p align="right">
- <a href="https://github.com/steve-stanton/AltCmdStore/wiki/Merge">Next</a>
+ <a href="Merge">Next</a>
 </p>

@@ -84,6 +84,6 @@ Altcmd will only let you modify local branches. And the merge command shown here
 
 
 <p align="right">
- <a href="https://github.com/steve-stanton/AltCmdStore/wiki/Push">Next</a>
+ <a href="Push">Next</a>
 </p>
 

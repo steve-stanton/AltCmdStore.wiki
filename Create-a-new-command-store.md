@@ -62,7 +62,6 @@ Unlike command data files, the content of an AC file will be updated each time a
 ````
 
 <p align="right">
- <a href="https://github.com/steve-stanton/AltCmdStore/wiki/Run-AltCmd-Session">Next</a>
- <a href="Run-AltCmd-Session">Next2</a>
+ <a href="Run-AltCmd-Session">Next</a>
 </p>
 
