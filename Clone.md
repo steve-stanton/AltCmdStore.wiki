@@ -82,3 +82,8 @@ So having added the extra name in the local branch, suppose you want to merge it
 
 Altcmd will only let you modify local branches. And the merge command shown here is attempting to modify a remote. To get the extra name into the parent, you have to first transfer it back to the origin using the push command.
 
+
+<p align="right">
+ <a href="https://github.com/steve-stanton/AltCmdStore/wiki/Push">Next</a>
+</p>
+
