@@ -98,3 +98,8 @@ The same procedure is used to merge new commands from the parent into the child:
 ```
 
 Whenever you merge, you need to be working in the branch that is to receive the extra commands. So, having entered the extra name as part of the parent branch, we had to then switch to the child before doing the merge.
+
+
+<p align="right">
+ <a href="https://github.com/steve-stanton/AltCmdStore/wiki/Clone">Next</a>
+</p>
