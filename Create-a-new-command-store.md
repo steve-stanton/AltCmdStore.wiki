@@ -62,6 +62,6 @@ Unlike command data files, the content of an AC file will be updated each time a
 ````
 
 <p align="right">
- <a href="Run-AltCmd-Session">Next</a>
+ <a href="Run-AltCmd-Session"><img src="Next.png"></a>
 </p>
 
