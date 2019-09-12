@@ -27,4 +27,9 @@ Every command data file contains three properties:
  * **CreatedAt** is the time when the command was entered.
  
 Any additional properties depend on the value for CmdName.
+
+
+<p align="right">
+ <a href="https://github.com/steve-stanton/AltCmdStore/wiki/Branches-and-Folders">Next</a>
+</p>
    
