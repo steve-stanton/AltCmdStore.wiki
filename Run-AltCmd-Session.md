@@ -48,7 +48,7 @@ To see what branches are currently defined, use the branch --list command:
 To exit the altcmd session, use the exit command (quit also works).
 
 <p align="right">
- <a href="Names-and-IDs">Next</a>
+ <a href="Names-and-IDs"><img src="Next.png"></a>
 </p>
 
 

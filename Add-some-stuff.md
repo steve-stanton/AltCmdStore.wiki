@@ -30,6 +30,6 @@ Any additional properties depend on the value for CmdName.
 
 
 <p align="right">
- <a href="Branches-and-Folders">Next</a>
+ <a href="Branches-and-Folders"><img src="Next.png"></a>
 </p>
    

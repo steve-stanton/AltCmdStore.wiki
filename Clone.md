@@ -84,6 +84,6 @@ Altcmd will only let you modify local branches. And the merge command shown here
 
 
 <p align="right">
- <a href="Push">Next</a>
+ <a href="Push"><img src="Next.png"></a>
 </p>
 

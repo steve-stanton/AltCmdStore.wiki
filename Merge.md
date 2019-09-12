@@ -101,5 +101,5 @@ Whenever you merge, you need to be working in the branch that is to receive the 
 
 
 <p align="right">
- <a href="Clone">Next</a>
+ <a href="Clone"><img src="Next.png"></a>
 </p>

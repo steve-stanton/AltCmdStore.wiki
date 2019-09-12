@@ -46,7 +46,7 @@ Notice too that the "ahead of parent" message has moved up to the /origin/work b
 
 
 <p align="right">
- <a href="Fetch">Next</a>
+ <a href="Fetch"><img src="Next.png"></a>
 </p>
 
 
