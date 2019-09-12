@@ -44,3 +44,9 @@ If you use the recall --all command, you will now see the extra name that had be
 
 Notice too that the "ahead of parent" message has moved up to the /origin/work branch. So the root branch still does not know about the extra name was added in the downstream store.
 
+
+<p align="right">
+ <a href="https://github.com/steve-stanton/AltCmdStore/wiki/Fetch">Next</a>
+</p>
+
+
