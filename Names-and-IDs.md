@@ -13,3 +13,7 @@ Command data files will never contain a reference to the user-perceived branch n
    [1]>
    
 ```
+
+<p align="right">
+ <a href="https://github.com/steve-stanton/AltCmdStore/wiki/Add-some-stuff">Next</a>
+</p>
