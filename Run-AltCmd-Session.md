@@ -47,6 +47,9 @@ To see what branches are currently defined, use the branch --list command:
 
 To exit the altcmd session, use the exit command (quit also works).
 
+<p align="right">
+ <a href="https://github.com/steve-stanton/AltCmdStore/wiki/Names-and-IDs">Next</a>
+</p>
 
 
 
