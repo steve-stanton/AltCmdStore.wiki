@@ -11,7 +11,7 @@ This may well mean that branch listings will become cluttered with work that is 
      ^/steve/work (ahead of parent by 2)
    *  /steve/work/+/.
    
-   4 commands in 1 local branch
+   25 commands in 1 local branch
    10 commands in 2 remote branches
 ```
 
