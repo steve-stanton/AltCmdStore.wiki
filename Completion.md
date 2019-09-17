@@ -15,7 +15,7 @@ This may well mean that branch listings will become cluttered with work that is 
    10 commands in 2 remote branches
 ```
 
-The path for a branch that has been completed will be displayed with "/." on the end. In the example above, the completed branch is still shown only because the --all option was included in the branch listing command.
+The path for a branch that has been completed will be displayed with "/." on the end. A branch listing will not show completed branches by default. It was shown in the example above only because the --all option was included in the branch listing command line.
 
 Branches that have been marked as completed are read-only. You can still switch to them, but you will not be able to append any further commands.
 
