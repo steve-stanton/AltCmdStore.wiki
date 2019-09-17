@@ -29,21 +29,12 @@ Use the help command to list the available commands:
    push       Push all changes to the upstream store
    recall     Recall recent command lines
    name       Save a name for use in testing
-   complete	  Mark a branch as completed
+   complete   Mark a branch as completed
 
    [1]>
 
 ```
 Entering help followed by the command name will list any command options.
-
-To see what branches are currently defined, use the branch --list command:
-
-```
-   [1]> branch --list
-   *  /hello
-
-   1 command in 1 local branch
-```
 
 To exit the altcmd session, use the exit command (quit also works).
 

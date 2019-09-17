@@ -4,14 +4,14 @@ To demonstrate this, first open the origin store and add a further name to the w
 
 ```
    C:\Alt> altcmd origin/work
-   work[5]> name Warren
+   work[5]> name Colin
    work[6]> ls -a
       /origin
    *  /origin/work (ahead of parent by 2)
      _/origin/work/steve (behind parent by 1)
 ```
 
-The extra name is known only to the work branch. If you wanted to, you could easily merge this into the parent branch because that is another local branch. But the work/steve branch is a remote. If you switch to that branch and try to merge, it won't work:
+Colin is known only to the work branch. If you wanted to, you could easily merge him into the parent branch because that is another local branch. But the work/steve branch is a remote. If you switch to that branch and try to merge, it won't work:
 
 ```
    work[6] cd steve
@@ -19,7 +19,7 @@ The extra name is known only to the work branch. If you wanted to, you could eas
    Attempt to mutate remote branch
 ```
 
-Remember that all remote branches are read-only. This applies to both upstream and downstream branches. To get the extra name into work/steve, you need to open the downstream store.
+Remember that all remote branches are read-only. This applies to both upstream and downstream branches. To get Colin into work/steve, you need to open the downstream store.
 
 ```
    _work/steve[2]> exit
@@ -58,3 +58,8 @@ Fetch copies command data from the upstream store to the corresponding branches 
    3 commands in 1 local branch
    10 commands in 2 remote branches
 ```
+
+
+<p align="right">
+ <a href="Completion"><img src="Next.png"></a>
+</p>

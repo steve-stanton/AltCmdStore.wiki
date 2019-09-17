@@ -4,7 +4,7 @@ Any reference to a branch that is stored in command data files will make use of 
 
 Branches also have a user-perceived name, which matches the name of the folder that contains the AC file. When we created a store called 'hello', it created a root branch also called 'hello'. This is represented by a new folder called 'hello'. 
 
-Command data files will never contain a reference to the user-perceived branch name. This means that you are free to rename the folder names if you want to.
+You are free to rename the folder names if you want to. If you rename the root folder, you change the name of the store, and also the name of the root branch.
 
 ```
    C:\Alt> rename hello origin

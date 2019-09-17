@@ -42,7 +42,7 @@ Altcmd makes no attempt to immediately merge command data that has been pushed f
 	 
 If you use the recall --all command, you will now see the extra name that had been added in the 'steve' branch is now known to /origin/work.
 
-Notice too that the "ahead of parent" message has moved up to the /origin/work branch. So the root branch still does not know about the extra name was added in the downstream store.
+Notice too that the "ahead of parent" message has moved up to the /origin/work branch. This just means that the root branch still does not know about the extra name was added in the downstream store.
 
 
 <p align="right">

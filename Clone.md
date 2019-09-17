@@ -42,7 +42,7 @@ When you repeat things with --all, you get the complete picture.
 ```
    ^[4]> ls --all
    * ^/steve
-     ^/steve/order51
+     ^/steve/work
 	 
    0 commands in 0 local branches
    8 commands in 2 remote branches
@@ -58,7 +58,7 @@ Changes can only be made in a new branch from one of the upstream branches. You 
 
 ```
    ^[4]> cd work
-   ^work[4]> name Walter
+   ^work[4]> name Tracey
    Created (and switched to) /steve/work/+
    work/+[2]> ls -a
      ^/steve
@@ -71,7 +71,7 @@ Changes can only be made in a new branch from one of the upstream branches. You 
 
 When a data entry command is entered while you are on an upstream branch, altcmd first creates a new branch called +, switches to that new branch, and writes the new command there.
 
-So having added the extra name in the local branch, suppose you want to merge it into the parent. That is easily done if the parent is also a local branch. But it won't work here:
+So having added Tracey in the local branch, suppose you want to merge her into the parent. That is easily done if the parent is also a local branch. But it won't work here:
 
 ```
    work/+[2]> cd ..
@@ -80,7 +80,7 @@ So having added the extra name in the local branch, suppose you want to merge it
    ^work[4]>
 ```
 
-Altcmd will only let you modify local branches. And the merge command shown here is attempting to modify a remote. To get the extra name into the parent, you have to first transfer it back to the origin using the push command.
+Altcmd will only let you modify local branches. And the merge command shown here is attempting to modify a remote. To get Tracey into the parent, you have to first transfer her back to the origin using the push command.
 
 
 <p align="right">

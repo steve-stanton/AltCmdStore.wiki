@@ -1,4 +1,4 @@
-When you create a new store, you get one branch (with a name that matches the name of the store). To create a child brand, run altcmd and use the branch command:
+When you create a new store, you get one branch (with a name that matches the name of the store). To create a child branch, run altcmd and use the branch command:
 
 ```
    C:\Alt> altcmd origin
@@ -84,7 +84,7 @@ Altcmd tries to provide command line syntax like that used by the git command li
  
  * checkout = cd
 
-Given that each branch is a folder, and they are structured in exactly the same way, you may well find it is more natural to use the aliases when working with branches.
+Given that each branch is a folder, and they have exactly the same hierarchy, you may well find it is more natural to use the folder aliases when working with branches.
 
 <p align="right">
  <a href="Merge"><img src="Next.png"></a>

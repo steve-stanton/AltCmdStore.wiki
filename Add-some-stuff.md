@@ -3,7 +3,7 @@ To see what happens when commands are added to a branch, run an altcmd session a
 ```
    C:\Alt> altcmd origin
    Opened origin (current branch is origin)
-   [1]> name Oliver
+   [1]> name Dave
    [2]>
  ```
  
@@ -14,7 +14,7 @@ Notice that having entered a name, the prompt number increases. This means that 
   "CmdName": "NameCmdLine",
   "Sequence": 1,
   "CreatedAt": "2019-09-10T19:33:23.8215795Z",
-  "Name": "Oliver"
+  "Name": "Dave"
 }
 ```
 

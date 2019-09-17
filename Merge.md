@@ -14,7 +14,7 @@ Here we have just the command line that was used to create the branch. You can a
 ```
    work[1]> recall --all
    /origin/work[0] = branch work 2
-   /origin[1] = name Oliver
+   /origin[1] = name Dave
    /origin[0] = ICreateStore
 ```
 
@@ -23,13 +23,13 @@ In addition to the command lines, you can also see the path of the branch that t
 Try adding some extra names to the work branch, and see what you get.
 
 ```
-   work[1]> name William
-   work[2]> name Wendy
+   work[1]> name Neil
+   work[2]> name Robin
    work[3]> recall --all
-   /origin/work[2] = name Wendy
-   /origin/work[1] = name William
+   /origin/work[2] = name Robin
+   /origin/work[1] = name Neil
    /origin/work[0] = branch work 2
-   /origin[1] = name Oliver
+   /origin[1] = name Dave
    /origin[0] = ICreateStore   
 ```
 
@@ -38,11 +38,11 @@ Now switch back to the parent branch to see what that shows. You can do that wit
 ```
    work[3]> cd ..
    [3]> recall -all
-   /origin[1] = name Oliver
+   /origin[1] = name Dave
    /origin[0] = ICreateStore   
 ```
 
-The extra commands entered into the child branch are unknown to the parent because they have not been merged. But before doing that, use the 'branch --list command to list the status of the branches (if you prefer, the 'ls' command alias does the same thing).
+Neil and Robin were entered into the child branch but because they have not been merged, they are still unknown to the parent. But before doing that, use the 'branch --list command to list the status of the branches (if you prefer, the 'ls' command alias does the same thing).
 
 ```
    [3] ls
@@ -59,11 +59,11 @@ Now merge the child branch and use the recall command to see what the parent loo
 ```
    [3] merge work
    [4] recall --all
-   /origin/work[2] = name Wendy
-   /origin/work[2] = name William
+   /origin/work[2] = name Robin
+   /origin/work[1] = name Neil
    /origin/work[0] = branch work 2
    /origin[2] = merge work [0,2]
-   /origin[1] = name Oliver
+   /origin[1] = name Dave
    /origin[0] = ICreateStore   
    
 ```
@@ -82,7 +82,7 @@ The parent branch now knows about the commands that were added via the child bra
 The same procedure is used to merge new commands from the parent into the child:
 
 ```
-   [3] name Olivia
+   [3] name Jennifer
    [4] ls
    *  /origin
       /origin/work (behind parent by 1)
@@ -97,7 +97,7 @@ The same procedure is used to merge new commands from the parent into the child:
    8 commands in 2 local branches   
 ```
 
-Whenever you merge, you need to be working in the branch that is to receive the extra commands. So, having entered the extra name as part of the parent branch, we had to then switch to the child before doing the merge.
+Whenever you merge, you need to be working in the branch that is to receive the extra commands. So, having entered Jennifer as part of the parent branch, we had to then switch to the child before doing the merge.
 
 
 <p align="right">
