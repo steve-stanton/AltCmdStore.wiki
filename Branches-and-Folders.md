@@ -76,7 +76,7 @@ When you switch branch, the command prompt also changes to remind you what branc
 
 ## Command Aliases
 
-Altcmd tries to provide command line syntax like that used by the git command line. However, a number of command aliases are also hard-coded.
+Altcmd tries to provide command line syntax like that used by the git command line. However, a number of command aliases can also be used.
 
  * branch = mkdir or md
  
