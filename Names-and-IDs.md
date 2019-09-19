@@ -17,3 +17,7 @@ You are free to rename the folder names if you want to. If you rename the root f
 <p align="right">
  <a href="Add-some-stuff"><img src="Next.png"></a>
 </p>
+
+<p>
+<img src="Next.png" style="transform:rotate(90deg);">
+</p>
