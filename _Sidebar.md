@@ -7,4 +7,4 @@
  * [Clones](https://github.com/steve-stanton/AltCmdStore/wiki/Clone)
  * [Push Upstream](https://github.com/steve-stanton/AltCmdStore/wiki/Push)
  * [Fetch Downstream](https://github.com/steve-stanton/AltCmdStore/wiki/Fetch)
- * [Completion](https://github.com/steve-stanton/AltCmdStore/wiki/Complete)
+ * [Completion](https://github.com/steve-stanton/AltCmdStore/wiki/Completion)
